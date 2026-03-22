@@ -1,5 +1,23 @@
-## Terms of Service (服务条款) 核心内容：
-#### 服务说明：本应用仅提供捏捏乐玩具的展示、视频播放及相关信息查询。
-#### 不保证性：展示内容仅供参考，不代表对产品质量的最终承诺。
-#### 知识产权：视频内容版权归原作者所有，用户不得擅自抓取或商业化使用。
-#### 第三方关联：本应用通过 TikTok API 获取数据，用户需同时遵守 TikTok 的服务条款。
+# Terms of Service
+
+**Effective Date:** 2026-03-22
+
+Welcome to the Squishy Toys Showcase App. By accessing or using our application, you agree to be bound by these Terms of Service.
+
+### 1. Description of Service
+This application is designed solely for the display, video playback, and information inquiry regarding Squishy Toys (捏捏乐). Our goal is to provide a curated viewing experience for toy enthusiasts.
+
+### 2. No Warranty & Disclaimer
+All content displayed in this app is for informational and entertainment purposes only. We do not manufacture these toys and do not provide any guarantees or final commitments regarding the quality, safety, or availability of the products shown. Use of the information is at your own risk.
+
+### 3. Intellectual Property
+All video content, music, and trademarks displayed are the property of their respective original creators or owners. Users are strictly prohibited from scraping, downloading for redistribution, or using any content from this app for commercial purposes without explicit permission from the rights holders.
+
+### 4. Third-Party Integration (TikTok API)
+This application retrieves data through the official TikTok API. By using this service, you also agree to comply with [TikTok's Terms of Service](https://www.tiktok.com). We are not responsible for any changes or restrictions imposed by TikTok regarding content availability.
+
+### 5. Limitation of Liability
+In no event shall the developer be liable for any damages arising out of the use or inability to use the services provided in this app.
+
+### 6. Modifications
+We reserve the right to modify these terms at any time. Continued use of the app after changes constitutes acceptance of the new terms.
